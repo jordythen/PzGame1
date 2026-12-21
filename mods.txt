@@ -2,6 +2,28 @@ VERSION = 1,
 
 mods
 {
+    mod = All Shots Fired Increase Aiming XP,
+    mod = ArmoredVests,
+    mod = ArmoredVestsPatch,
+    mod = AttachmentsUI,
+    mod = BarricadeTheDoor,
+    mod = NeatUI_Framework,
+    mod = CleanUI,
+    mod = DIYWeapons,
+    mod = ExerciseWithCorpses,
+    mod = ZombieBuddy,
+    mod = HALFLINGS,
+    mod = HopOverIt,
+    mod = HydeCoBeavers,
+    mod = HydeCoBees,
+    mod = HydeCoFrogs,
+    mod = HydeCoOrchard,
+    mod = HydeCoRobins,
+    mod = HydeCoSquirrels,
+    mod = ImprovisedSilencers,
+    mod = MinimalSidebar,
+    mod = NeatUI_Mechanics,
+    mod = Super_Gore_by_mrdocs,
 }
 
 maps
